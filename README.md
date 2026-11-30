@@ -11,7 +11,7 @@ this project is a NetworkWalks Week 4 Black-Box Penetration Testing Project focu
 
 ## Overview
 
-This repository documents a simulated black-box penetration testing engagement conducted as part of the NetworkWalks Batch B083 Week 4 cybersecurity training program.
+This repository documents a simulated black-box penetration testing engagement conducted as part of the NetworkWalks Batch B084 Week 4 cybersecurity training program.
 
 The assessment focused on identifying security weaknesses, retrieving sensitive data, analyzing exposed information, and producing a professional vulnerability assessment report.
 
@@ -150,7 +150,7 @@ Deliverables:
 - Employee salary information accessible.
 - Internal shareholder information disclosed.
 - Confidential documents insufficiently protected.
-
+`
 ### High
 
 - Inadequate access controls.
@@ -173,9 +173,13 @@ Deliverables:
 
 ## Disclaimer
 
-This repository is for educational and training purposes only.
 
-All activities referenced were conducted within an authorized laboratory environment. No techniques or methodologies described in this repository should be applied to systems without explicit written authorization from the owner.
+>This repository is for educational and training purposes only.
+
+>All activities referenced were conducted within an authorized laboratory environment. No techniques or methodologies described in this repository should be applied to systems without explicit written authorization from the owner.
 
 ---
-ALBERT STEPHEN
+## ALBERT STEPHEN
+
+linkdln: https://lnkd.in/p/dPmKCYYk
+
