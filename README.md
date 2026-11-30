@@ -1,6 +1,75 @@
 # NetworkWalks-ALBERT-STEPEN-Week 4 Black-Box Penetration Testing Project
 this project is a NetworkWalks Week 4 Black-Box Penetration Testing Project focused on a simulated assessment of Mediroza General Hospital. The engagement includes four milestones: initial access, encrypted file recovery, confidential data exposure analysis, and a professional penetration testing report.
 
+# Mediroza General Hospital - Black Box Penetration Testing Project
+
+A cybersecurity training project completed as part of the NetworkWalks Batch B083 Week 4 practical assessment.
+
+The project simulates a real-world black-box penetration testing engagement against a healthcare organization's web infrastructure. Participants are tasked with conducting reconnaissance, identifying vulnerabilities, recovering encrypted files, analyzing sensitive data exposures, and documenting findings in a professional penetration testing report.
+
+> Educational project conducted in an authorized lab environment. Do not perform security testing against systems without explicit written permission.
+
+## Project Objectives
+
+- Perform black-box reconnaissance against the target.
+- Identify exposed attack surfaces.
+- Retrieve sensitive documents.
+- Recover encrypted PDF files.
+- Analyze exposed organizational data.
+- Extract staff salary information.
+- Analyze shareholder information.
+- Produce a professional penetration testing report.
+
+## Project Milestones
+
+### M1 - Initial Access
+- Conduct reconnaissance.
+- Identify exposed entry points.
+- Gain access to restricted resources.
+- Retrieve three confidential patient PDF reports.
+
+### M2 - Data Extraction
+- Analyze PDF protection mechanisms.
+- Recover access to encrypted files.
+- Validate recovered contents.
+
+### M3 - Critical Data Exposure
+- Investigate exposed backup files.
+- Extract employee salary information.
+- Extract shareholder ownership information.
+- Document evidence of data exposure.
+
+### M4 - Penetration Testing Report
+- Executive Summary
+- Scope and Methodology
+- Findings and Evidence
+- Risk Rating
+- Recommendations and Remediation
+
+## Skills Demonstrated
+
+- Web Application Reconnaissance
+- Vulnerability Assessment
+- Data Exposure Analysis
+- Password Recovery
+- Security Reporting
+- Risk Assessment
+- Evidence Collection
+
+## Deliverables
+
+- Recovered PDF Reports
+- Evidence Screenshots
+- Salary Exposure Analysis
+- Shareholder Exposure Analysis
+- Final Penetration Testing Report
+
+## Disclaimer
+
+
+This repository contains educational material from an authorized training exercise. All testing activities were conducted in a controlled environment with written authorization. Techniques discussed must never be used against systems without explicit permission.
+
+
 
 # Mediroza General Hospital - Black Box Penetration Testing Engagement
 
@@ -167,4 +236,3 @@ This repository is for educational and training purposes only.
 All activities referenced were conducted within an authorized laboratory environment. No techniques or methodologies described in this repository should be applied to systems without explicit written authorization from the owner.
 
 ---
-© NetworkWalks Training
